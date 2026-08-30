@@ -4,6 +4,10 @@ A browser-based **Simon Says memory game** built with **HTML, CSS, and JavaScrip
 
 The game generates a sequence of colors that the player must remember and repeat correctly. With each level, the sequence becomes longer, making the game progressively more challenging.
 
+## 🚀 Live Demo
+
+🎮 **[Play Simon Says Game](https://amritkumarbuilds.github.io/Simon-Says-Game/)**
+
 ## ✨ Features
 
 - 🎯 Random color sequence generation
@@ -23,13 +27,14 @@ The game generates a sequence of colors that the player must remember and repeat
 
 ## 🎮 How to Play
 
-1. Open the game in your browser.
+1. Open the **[Live Demo](https://amritkumarbuilds.github.io/Simon-Says-Game/)**.
 2. Press any key to start the game.
 3. Watch the color that flashes.
 4. Click the corresponding color button.
 5. Remember the previous sequence and the newly added color at each level.
 6. Continue until you make a mistake.
 7. Your current level represents your score.
+8. Press any key to restart after Game Over.
 
 ## 📂 Project Structure
 
@@ -61,9 +66,3 @@ Simon-Says-Game/
 - 📱 Improve mobile responsiveness
 - 🎮 Add dedicated Start/Restart buttons
 - ✨ Improve animations and overall UI
-
-## 👨‍💻 Author
-
-**Amrit Kumar**
-
-Built as a JavaScript practice project to strengthen **DOM manipulation, event handling, and game logic**.
